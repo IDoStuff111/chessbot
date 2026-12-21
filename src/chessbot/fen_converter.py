@@ -48,20 +48,11 @@ class FenConverter:
           pieces[i].append(rows[i][j])
 
     castling_rights = {
-      "K": False,
-      "Q": False,
-      "k": False,
-      "q": False,
+      "K": "K" in all_parts[2],
+      "Q": "Q" in all_parts[2],
+      "k": "k" in all_parts[2],
+      "q": "q" in all_parts[2],
     }
-
-    if "K" in all_parts[2]:
-      castling_rights["K"] = True
-    if "Q" in all_parts[2]:
-      castling_rights["Q"] = True
-    if "k" in all_parts[2]:
-      castling_rights["k"] = True
-    if "q" in all_parts[2]:
-      castling_rights["q"] = True
 
     return BoardState(pieces, all_parts[1], castling_rights, all_parts[3], all_parts[4], all_parts[5])
 
