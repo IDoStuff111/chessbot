@@ -13,4 +13,4 @@ board_state = \
     ["P", "P", "P", "P", "P", "P", "P", "P"],
     ["R", "N", "B", "Q", "K", "B", "N", "R"]
   ]
-print(FenConverter.encode_to_fen(board_state))
+print(FenConverter.decode_from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"))

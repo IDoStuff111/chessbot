@@ -20,18 +20,11 @@ class FenConverter:
       fen_string += "/"
     return fen_string[0:-1]
 
-  @staticmethod
-  def decode_from_fen (fen_string):
-    board_state = {
-
-    }
-   # for row in fen_string:
-     # for char in row:
 
 
-  board_state = []
 
 
 
 
   #rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+  #rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR
