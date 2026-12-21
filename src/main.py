@@ -14,3 +14,5 @@ board_state = \
     ["R", "N", "B", "Q", "K", "B", "N", "R"]
   ]
 print(FenConverter.decode_from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"))
+#ranks and files are indexed at 1
+#files are numbers
