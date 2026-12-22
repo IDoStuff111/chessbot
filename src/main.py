@@ -19,4 +19,3 @@ print(state)
 
 fen = FenConverter.encode_to_fen(state)
 print(fen)
-
