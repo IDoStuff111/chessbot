@@ -1,21 +1,13 @@
-turn = "w"
-
+from chessbot.pieces import Pieces
 from chessbot.fen_converter import FenConverter
 
-board_state = \
-  [
-    ["r", "n", "b", "q", "k", "b", "n", "r"],
-    ["p", "p", "p", "p", "p", "p", "p", "p"],
-    [" ", " ", " ", " ", " ", " ", " ", " "],
-    [" ", " ", " ", " ", " ", " ", " ", " "],
-    [" ", " ", " ", " ", " ", " ", " ", " "],
-    [" ", " ", " ", " ", " ", " ", " ", " "],
-    ["P", "P", "P", "P", "P", "P", "P", "P"],
-    ["R", "N", "B", "Q", "K", "B", "N", "R"]
-  ]
 
-state = FenConverter.decode_to_state("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1")
+
+state = FenConverter.decode_to_state("8/4K3/8/3B4/8/8/8/6k1 w - - 0 1")
 print(state)
 
 fen = FenConverter.encode_to_fen(state)
-print(fen)
+test = Pieces("B", "w", 27)
+test.calc_bishop_moves(test.color, test.location, state)
+print(state.castling_rights["K"])
+
